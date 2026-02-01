@@ -1,0 +1,15 @@
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+  batch:
+    job:
+      enabled: false
+    initialize-schema: always
+
+#logging:
+#  level:
+#    org.springframework.batch: DEBUG
+
+
+
+
